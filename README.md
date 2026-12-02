@@ -10,7 +10,7 @@ konten otomatis (video lirik, cover art, pemisah stem, dan seterusnya).
 
 ---
 
-## Cara pakai (paling gampang) 1
+## Cara pakai (paling gampang)
 
 1. Clone repo ini ke folder kerja agent kamu:
    ```bash
