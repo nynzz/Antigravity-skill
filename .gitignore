@@ -1,0 +1,26 @@
+# skill project (dibuat agent, tidak perlu commit)
+output/
+tmp/
+*.mp4
+*.png
+words.json
+timeline.json
+node_modules/
+__pycache__/
+*.pyc
+.env
+
+# system cruft di root repo (jangan dirayu commit)
+.bash_history
+.bashrc
+.home/
+.cache/
+.hermes/
+.cargo/
+.config/
+.npm/
+.pm2/
+.profile
+.ssh/
+.hwget-hsts
+halo_bg.png

@@ -1,0 +1,31 @@
+{
+  "title": "Lyrics",
+  "fontPath": "",
+  "terminal": false,
+  "terminalPrompt": "PS C:\\song> node lyrics.js",
+  "view": { "chars": 9.5, "cursorX": 0.74, "lineY": 0.46 },
+  "colors": {
+    "bg": "#000000",
+    "stageOut": "#000000",
+    "band": "rgba(45,75,115,0.38)",
+    "panel": "#101014",
+    "text": "#d4d4d4",
+    "dim": "#9d9d9d",
+    "err": "#f14c4c",
+    "popup": "#1b1d22",
+    "popupSel": "#04395e",
+    "keyword": "#c04bd6",
+    "punct": "#a8a8a8",
+    "pink": "#ff3d77",
+    "teal": "#2fc4c9",
+    "blue": "#3aa0ff",
+    "yellow": "#f2c14e",
+    "white": "#ececec",
+    "orange": "#ff9a45"
+  },
+  "camera": { "yaw": 0.3, "zoomBase": 1.0, "zoomGain": 0.08, "roll": 0.1, "tilt": 0.1, "pulse": 0.03, "kick": 0.03, "panY": 30 },
+  "curve": { "radius": 1800, "strips": 540 },
+  "blur": { "strength": 0.95, "downscale": 9, "bloom": 0.3 },
+  "errorCooldown": 8,
+  "errorWords": ["pain", "hurt", "cry", "tears", "sad", "lost", "broken", "goodbye", "alone", "die", "dead", "blood", "sorry", "afraid", "bleed", "hell", "gone", "leave", "sakit", "luka", "pergi", "hilang", "sendiri", "maaf", "mati", "takut"]
+}
