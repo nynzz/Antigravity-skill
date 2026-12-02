@@ -14,7 +14,7 @@ konten otomatis (video lirik, cover art, pemisah stem, dan seterusnya).
 
 1. Clone repo ini ke folder kerja agent kamu:
    ```bash
-   git clone https://github.com/SeLeCe-dev/Antigravity-skill.git
+   git clone https://github.com/nynzz/Antigravity-skill.git
    cd Antigravity-skill
    ```
 2. Taruh skill di folder kerja agent (contoh Antigravity):
