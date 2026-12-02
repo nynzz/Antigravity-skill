@@ -1,0 +1,19 @@
+{
+  "title": "Skill Template",
+  "colors": {
+    "bg": "#000000",
+    "text": "#d4d4d4",
+    "accent": "#ff3d77"
+  },
+  "params": {
+    "speed": 1.0,
+    "zoom": 1.0,
+    "blur": 0.0,
+    "glow": 0.0
+  },
+  "output": {
+    "format": "mp4",
+    "vertical": false,
+    "fps": 120
+  }
+}

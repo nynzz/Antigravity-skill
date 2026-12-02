@@ -1,0 +1,17 @@
+{
+  "title": "Audio Split",
+  "colors": {
+    "bg": "#000000",
+    "text": "#d4d4d4",
+    "accent": "#3aa0ff"
+  },
+  "params": {
+    "model": "mdx",
+    "device": "cuda",
+    "speed": 1.0
+  },
+  "output": {
+    "format": "wav",
+    "stems": ["vocals", "bass", "drums", "other"]
+  }
+}

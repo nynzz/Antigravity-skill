@@ -1,0 +1,22 @@
+{
+  "title": "Cover Art",
+  "colors": {
+    "bg": "#000000",
+    "text": "#e6e6e6",
+    "accent": "#3aa0ff",
+    "glow": "#ff3d77",
+    "halo": "#2fc4c9"
+  },
+  "params": {
+    "zoom": 1.0,
+    "glow": 0.7,
+    "glitch": 0.15,
+    "halos": 1
+  },
+  "output": {
+    "format": "png",
+    "vertical": true,
+    "width": 1080,
+    "height": 1920
+  }
+}
