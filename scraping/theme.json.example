@@ -1,0 +1,120 @@
+{
+  "global": {
+    "rateLimit": 1.0,
+    "rateLimitBurst": 3,
+    "timeout": 30000,
+    "maxRetries": 3,
+    "retryBackoff": 2000,
+    "proxy": {
+      "enabled": false,
+      "list": [],
+      "rotate": true
+    },
+    "outputFormat": "json",
+    "outputDir": "output",
+    "downloadDir": "output/media",
+    "cache": {
+      "enabled": true,
+      "ttl": 86400000,
+      "dir": "output/.cache"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "headers": {
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+      "Accept-Language": "en-US,en;q=0.9,id;q=0.8"
+    }
+  },
+  "youtube": {
+    "apiKey": "${YOUTUBE_API_KEY:-}",
+    "useInnerTube": true,
+    "innerTubeClient": "WEB",
+    "rateLimit": 0.5,
+    "download": {
+      "quality": "720p",
+      "format": "mp4",
+      "audioOnly": false,
+      "subtitles": true,
+      "subtitleLangs": ["id", "en", "auto"],
+      "noWatermark": true,
+      "sponsorBlock": false
+    },
+    "search": {
+      "maxResults": 50,
+      "order": "relevance",
+      "safeSearch": "moderate"
+    },
+    "homeSeeds": ["trending music", "viral video", "berita hari ini"],
+    "downloader": {
+      "jsRuntime": "node",
+      "remoteComponents": "ejs:github"
+    }
+  },
+  "spotify": {
+    "clientId": "${SPOTIFY_CLIENT_ID:-}",
+    "clientSecret": "${SPOTIFY_CLIENT_SECRET:-}",
+    "redirectUri": "http://localhost:8888/callback",
+    "rateLimit": 1.0,
+    "market": "ID",
+    "audioFeatures": true,
+    "download": {
+      "enabled": false,
+      "quality": "320kbps"
+    }
+  },
+  "tiktok": {
+    "rateLimit": 0.5,
+    "useUnofficialAPI": true,
+    "download": {
+      "enabled": true,
+      "watermark": false,
+      "quality": "720p"
+    },
+    "search": {
+      "maxResults": 30
+    }
+  },
+  "twitter": {
+    "rateLimit": 0.3,
+    "accounts": [],
+    "useTwscrape": true,
+    "apiV2": {
+      "bearerToken": "${TWITTER_BEARER_TOKEN:-}",
+      "enabled": false
+    },
+    "download": {
+      "enabled": true,
+      "mediaQuality": "high"
+    }
+  },
+  "instagram": {
+    "rateLimit": 0.3,
+    "sessionId": "${INSTAGRAM_SESSION_ID:-}",
+    "login": {
+      "username": "${INSTAGRAM_USERNAME:-}",
+      "password": "${INSTAGRAM_PASSWORD:-}"
+    },
+    "download": {
+      "enabled": true,
+      "stories": true,
+      "highlights": true,
+      "reels": true
+    }
+  },
+  "generic": {
+    "rateLimit": 1.0,
+    "defaultWait": 3000,
+    "defaultScroll": 0,
+    "waitUntil": "networkidle",
+    "blockResources": ["image", "stylesheet", "font", "media"],
+    "viewport": { "width": 1280, "height": 720 },
+    "stealth": true,
+    "download": {
+      "enabled": false
+    }
+  },
+  "storage": {
+    "json": { "pretty": true },
+    "csv": { "delimiter": ",", "header": true },
+    "sqlite": { "filename": "scraping.db", "tablePrefix": "scrape_" }
+  }
+}

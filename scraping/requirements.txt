@@ -1,0 +1,35 @@
+# Core scraping & media
+yt-dlp>=2024.1.0
+spotipy>=2.23.0
+instaloader>=4.10.0
+twscrape>=1.15.0
+tiktok-api>=1.0.5
+
+# HTTP & parsing
+requests>=2.31.0
+aiohttp>=3.9.0
+httpx>=0.25.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+selectolax>=0.3.0
+
+# Data & storage
+pandas>=2.1.0
+sqlalchemy>=2.0.0
+sqlite-utils>=3.33.0
+
+# Utilities
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+tqdm>=4.66.0
+tenacity>=8.2.0
+fake-useragent>=1.5.0
+proxy-rotator>=0.1.0
+
+# Async & concurrency
+asyncio-throttle>=1.0.0
+aiolimiter>=1.1.0
+
+# Media processing
+ffmpeg-python>=0.2.0
+imageio-ffmpeg>=0.4.0

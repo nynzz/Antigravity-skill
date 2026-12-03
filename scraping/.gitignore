@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Output
+output/
+*.log
+*.sqlite
+*.db
+
+# Config (sensitive)
+theme.json.local
+.env
+.env.local
+
+# Playwright
+playwright-report/
+test-results/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+*.cache
+.cache/
+
+# Media downloads (large files)
+output/media/*.mp4
+output/media/*.mkv
+output/media/*.webm
+output/media/*.mp3
+output/media/*.m4a
+output/media/*.wav
+output/media/*.jpg
+output/media/*.png

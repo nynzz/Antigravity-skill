@@ -64,6 +64,7 @@ Cara pakai (paling gampang) 2
 | Skill | Tujuan | Status |
 |---|---|---|
 | `vscode-lyric-video` | Video lirik "coding VS Code 3D" | ✅ aktif |
+| `scraping` | Scraper modular: YouTube, Spotify, TikTok, Twitter/X, Instagram, generic + resolve/file (MediaFire) + download yt-dlp | ✅ aktif |
 | `skill-template` | Template bikin skill baru | ✅ aktif |
 | `cover-art` | Cover/poster/foto neon+halo | ✅ aktif |
 | `audio-split` | Pisah lagu jadi stem | ✅ aktif |

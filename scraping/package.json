@@ -1,0 +1,48 @@
+{
+  "name": "scraping",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modular scraping engine for YouTube, Spotify, TikTok, Twitter/X, Instagram, and generic sites",
+  "type": "module",
+  "main": "scripts/scrape.js",
+  "scripts": {
+    "scrape": "node scripts/scrape.js",
+    "youtube": "node scripts/scrape.js --target youtube",
+    "spotify": "node scripts/scrape.js --target spotify",
+    "tiktok": "node scripts/scrape.js --target tiktok",
+    "twitter": "node scripts/scrape.js --target twitter",
+    "instagram": "node scripts/scrape.js --target instagram",
+    "generic": "node scripts/scrape.js --target generic",
+    "install:playwright": "npx playwright install chromium",
+    "test": "node --test scripts/**/*.test.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "axios-cookiejar-support": "^5.0.5",
+    "better-sqlite3": "^9.4.0",
+    "bottleneck": "^2.19.5",
+    "chalk": "^5.3.0",
+    "cheerio": "^1.0.0-rc.12",
+    "cli-progress": "^3.12.0",
+    "commander": "^12.0.0",
+    "csv-writer": "^1.6.0",
+    "date-fns": "^3.6.0",
+    "fast-xml-parser": "^4.4.0",
+    "form-data": "^4.0.0",
+    "js-yaml": "^4.1.0",
+    "ora": "^8.0.1",
+    "p-limit": "^5.0.0",
+    "playwright": "^1.44.0",
+    "proxy-agent": "^6.3.0",
+    "qs": "^6.12.0",
+    "tough-cookie": "^4.1.4",
+    "yaml": "^2.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
