@@ -1,0 +1,11 @@
+{
+  "name": "jj-edit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beat-synced '9:16 your photo' edit generator (CapCut jj-edit style)",
+  "type": "commonjs",
+  "main": "scripts/make.js",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  }
+}

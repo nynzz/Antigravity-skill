@@ -1,0 +1,55 @@
+{
+  "name": "jj-edit",
+  "defaults": {
+    "label": ""
+  },
+  "output": {
+    "size": { "W": 720, "H": 1280 },
+    "fps": 30
+  },
+  "duration": {
+    "max": 90
+  },
+  "analysis": {
+    "bpmMin": 60,
+    "bpmMax": 200
+  },
+  "beat": {
+    "introBeatsPerShot": 2,
+    "dropBeatsPerShot": 1,
+    "introIntensity": 0.35,
+    "dropIntensity": 1.0,
+    "flash": 0.55,
+    "zoomPunch": 0.09,
+    "glitch": 0.6,
+    "shake": 0.5,
+    "spin": 0.35,
+    "grayscaleChance": 0.18,
+    "maxSegments": 400
+  },
+  "layout": {
+    "insetWidth": 0.76,
+    "insetMaxHeight": 0.66,
+    "insetY": 0.42
+  },
+  "style": {
+    "borderColor": "#f4f4f4",
+    "radius": 0.045,
+    "border": 0.012,
+    "labelSize": 0.055,
+    "labelY": 0.88,
+    "labelBg": "rgba(0,0,0,0.38)",
+    "vignette": 0.35,
+    "grain": 0.05,
+    "flashColor": "#ffffff"
+  },
+  "background": {
+    "bgScale": 0.5,
+    "bgZoom": 1.18,
+    "bgDark": 0.42
+  },
+  "encode": {
+    "crf": 20,
+    "audioBitrate": "192k"
+  }
+}

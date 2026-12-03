@@ -59,12 +59,38 @@ Cara pakai (paling gampang) 2
    6. Kasih tahu path file TIKTOK_HD_60FPS.mp4 di akhir.
    ```
 
+## jj-edit (photo beat-sync)
+
+Template "9:16 your photo" ala CapCut: foto di frame putih rounded, background blur,
+caption per foto, dan **ganti foto ngikutin beat lagu** (intro slow, drop = 1 beat/foto
++ flash/zoom-punch/glitch).
+
+```bash
+cd jj-edit
+npm install
+sudo apt-get install -y ffmpeg
+pip install --break-system-packages librosa soundfile numpy   # opsional, disarankan
+
+node scripts/make.js --audio lagu.mp3 --images ./photos --label "@nynzz" --out output/hasil.mp4
+```
+
+Prompt ke agent:
+
+```
+Pakai skill jj-edit.
+Lagu: lagu.mp3
+Foto: ./foto/
+Label: @nynzz
+Bikin 20 detik, 720x1280, ganti foto tiap beat pas drop.
+```
+
 ## Daftar skill
 
 | Skill | Tujuan | Status |
 |---|---|---|
 | `vscode-lyric-video` | Video lirik "coding VS Code 3D" | ✅ aktif |
 | `scraping` | Scraper modular: YouTube, Spotify, TikTok, Twitter/X, Instagram, generic + resolve/file (MediaFire) + download yt-dlp | ✅ aktif |
+| `jj-edit` | Video "jj edit" beat-sync: foto frame putih + background blur, ganti foto tiap beat pas drop | ✅ aktif |
 | `skill-template` | Template bikin skill baru | ✅ aktif |
 | `cover-art` | Cover/poster/foto neon+halo | ✅ aktif |
 | `audio-split` | Pisah lagu jadi stem | ✅ aktif |
